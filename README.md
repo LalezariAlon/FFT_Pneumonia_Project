@@ -8,6 +8,9 @@ Compared to Inputs:
 2. Raw image data
 3. Raw image data
 
+Pure FFT: 
+High pass, low pass and band pass filters as inputs. 
+
 Using external validation set to evaluate robustness of the model. 
 
 Results - as seen in the AUC results - no improvement in accuracy or robustness using the FFT method compared to the standard raw images inputs. 
@@ -17,5 +20,8 @@ Results - as seen in the AUC results - no improvement in accuracy or robustness 
 <img width="593" height="295" alt="image" src="https://github.com/user-attachments/assets/dc5f9a33-481c-4816-86c5-9df400d541ff" />
 
 <img width="307" height="215" alt="image" src="https://github.com/user-attachments/assets/c6241f50-30e6-4b91-bfec-82ddbfcf9f7f" />
+
+<img width="1226" height="1250" alt="image" src="https://github.com/user-attachments/assets/e9a73217-ed88-42af-b5ea-968cfbf9dc58" />
+
 
 
