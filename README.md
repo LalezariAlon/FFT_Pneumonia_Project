@@ -1,4 +1,6 @@
 FFT pneumonia project using DenseNet $121$ Inputs: 
+
+FFT_MultiChannel: 
 1. Low Pass Filter images
 2. High Pass filter images
 3. Raw images
